@@ -1,0 +1,15 @@
+{
+  "schema_version": 3,
+  "fingerprints_format": "labnote-fingerprint-timestamp-v4",
+  "product": "Labnote",
+  "ledger_date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-02T16:00:00Z",
+  "publication_scope": "research_log_latest_fingerprints",
+  "privacy_note": "No log titles, bodies, authors, project names, or attachment names are published.",
+  "record_count": 0,
+  "fingerprints_file": "fingerprints.txt",
+  "fingerprints_sha256": "fba7193d9cefb12217fc47d6ceb2acbd7ef2f19c11b2ed0f9f29f7eb8832fbaa",
+  "previous_manifest_sha256": "44636e9053a6d07b0aaa788105ac60f67a9ef011599982088454c80b4bd03743",
+  "records": []
+}
