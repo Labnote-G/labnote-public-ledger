@@ -1,0 +1,30 @@
+{
+  "schema_version": 3,
+  "fingerprints_format": "labnote-fingerprint-timestamp-v4",
+  "product": "Labnote",
+  "ledger_date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-14T16:00:00Z",
+  "publication_scope": "research_log_latest_fingerprints",
+  "privacy_note": "No log titles, bodies, authors, project names, or attachment names are published.",
+  "record_count": 2,
+  "fingerprints_file": "fingerprints.txt",
+  "fingerprints_sha256": "af104f046c2a91d7e8e0b7548d90609e53fb72b4f7bb56ba5cd94bfcedc35401",
+  "previous_manifest_sha256": "eb8a0ac3ad685bfdc8b10122e42637ad7ed082e9e8ccd7e00f2fd0c94dde7ce7",
+  "records": [
+    {
+      "sequence": 1,
+      "labnote_serial": "labnote0007088",
+      "fingerprint": "2817e57d0c4a97f6456d7bc606976c9e96866b2b7b5acc5220efe238bf1a8394",
+      "fingerprinted_at": "2026-12-14T14:41:41Z",
+      "timestamp_status": "PENDING"
+    },
+    {
+      "sequence": 2,
+      "labnote_serial": "labnote0007087",
+      "fingerprint": "ce68cce6ae150e082e1c309618074a6f987e96bd4bc4399226bb0128fa2e01a6",
+      "fingerprinted_at": "2026-12-14T11:25:39Z",
+      "timestamp_status": "PENDING"
+    }
+  ]
+}
