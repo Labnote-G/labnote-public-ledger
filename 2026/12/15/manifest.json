@@ -1,0 +1,1566 @@
+{
+  "schema_version": 3,
+  "fingerprints_format": "labnote-fingerprint-timestamp-v4",
+  "product": "Labnote",
+  "ledger_date": "2026-12-15",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-15T16:00:00Z",
+  "publication_scope": "research_log_latest_fingerprints",
+  "privacy_note": "No log titles, bodies, authors, project names, or attachment names are published.",
+  "record_count": 155,
+  "fingerprints_file": "fingerprints.txt",
+  "fingerprints_sha256": "a06722b267cbd08ccb69097afd65bfe0e7e6081e54c5c6aac35518ac88982fa4",
+  "previous_manifest_sha256": "f9c0e4a9b366f681d8a7f48dd627a50439a3050ec3b5af5e88b75642ef0ae0c7",
+  "records": [
+    {
+      "sequence": 1,
+      "labnote_serial": "labnote0007136",
+      "fingerprint": "002c2533949249b42f46f88f2dede77cbb0f59be217d759c7363b0733f399661",
+      "fingerprinted_at": "2026-12-15T08:02:14Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:05Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187238"
+    },
+    {
+      "sequence": 2,
+      "labnote_serial": "labnote0007127",
+      "fingerprint": "082585b4da546e22d53ccf33c3e58fd715754e537b88a3aaac39aaba33416276",
+      "fingerprinted_at": "2026-12-15T08:02:09Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:29Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186943"
+    },
+    {
+      "sequence": 3,
+      "labnote_serial": "labnote0007240",
+      "fingerprint": "0a0f9377f7dde0380d1136e567ac7afdbd698a855322274d77b3ab27d7ae7c01",
+      "fingerprinted_at": "2026-12-15T08:03:05Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:33Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189724"
+    },
+    {
+      "sequence": 4,
+      "labnote_serial": "labnote0007106",
+      "fingerprint": "0d56bd24a54afad57f9a82766b8ece327479cae39708af073ee48cff3934b268",
+      "fingerprinted_at": "2026-12-15T08:01:53Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:29Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186483"
+    },
+    {
+      "sequence": 5,
+      "labnote_serial": "labnote0007121",
+      "fingerprint": "0e87c04c5c3fa230d9224d70ee666f73ee672668dc4bb9f0a62b0289b3c21915",
+      "fingerprinted_at": "2026-12-15T08:02:05Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:17Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186845"
+    },
+    {
+      "sequence": 6,
+      "labnote_serial": "labnote0007174",
+      "fingerprint": "0fa56634ffac6fe4a417872ce5e2d202b16917b012d7689151432a1b4911dc00",
+      "fingerprinted_at": "2026-12-15T08:02:31Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:54Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188048"
+    },
+    {
+      "sequence": 7,
+      "labnote_serial": "labnote0007159",
+      "fingerprint": "0fc994938c625d65f6c2298fa378aee7ef24151240003abbb84ff1fed76f1233",
+      "fingerprinted_at": "2026-12-15T08:02:24Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:09Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187706"
+    },
+    {
+      "sequence": 8,
+      "labnote_serial": "labnote0007156",
+      "fingerprint": "1218531c5bc3c3e4c6cddcb46761db0e205a9fad29ba89ec90aaa41d35ee324f",
+      "fingerprinted_at": "2026-12-15T08:02:23Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:03Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187637"
+    },
+    {
+      "sequence": 9,
+      "labnote_serial": "labnote0007124",
+      "fingerprint": "15bb343216a1e49a90486428cf26537c6af28284415201853bf3200257949893",
+      "fingerprinted_at": "2026-12-15T08:02:07Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:25Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186914"
+    },
+    {
+      "sequence": 10,
+      "labnote_serial": "labnote0007217",
+      "fingerprint": "1690687df5ef16440c1294f8dc17e7af0753ee8f12df4673f7894e95efcdf743",
+      "fingerprinted_at": "2026-12-15T08:02:51Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:33Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189282"
+    },
+    {
+      "sequence": 11,
+      "labnote_serial": "labnote0007175",
+      "fingerprint": "176339359381a0f7912339a69f6d323968adc89e799621bd0fed869243200ba0",
+      "fingerprinted_at": "2026-12-15T08:02:32Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:38Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189755"
+    },
+    {
+      "sequence": 12,
+      "labnote_serial": "labnote0007099",
+      "fingerprint": "1961489db43afd2d0de99cadd594df2febf54468aa3f60f8332bee584570d991",
+      "fingerprinted_at": "2026-12-15T08:01:49Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:20Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186395"
+    },
+    {
+      "sequence": 13,
+      "labnote_serial": "labnote0007164",
+      "fingerprint": "19dcfaa66d8fedfaa7d4a8d753e64519fbb4de97b055af027e27ba4a2e9686fb",
+      "fingerprinted_at": "2026-12-15T08:02:27Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:20Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187786"
+    },
+    {
+      "sequence": 14,
+      "labnote_serial": "labnote0007211",
+      "fingerprint": "1a8cffc5b7c323722d3918e03bcef7a001d4afc0be983e5d069d0a28a877815e",
+      "fingerprinted_at": "2026-12-15T08:02:48Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:24Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189211"
+    },
+    {
+      "sequence": 15,
+      "labnote_serial": "labnote0007137",
+      "fingerprint": "1d0d3336228147d62d656c4afd05cf1753a9f7b16f2e111266bf47c62396a5f2",
+      "fingerprinted_at": "2026-12-15T08:02:14Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:07Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187251"
+    },
+    {
+      "sequence": 16,
+      "labnote_serial": "labnote0007131",
+      "fingerprint": "1e027114c243445d9f2e59cc5c906bb60cc2d5bead88773caaa7fc96bd644b4e",
+      "fingerprinted_at": "2026-12-15T08:02:11Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:58Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187164"
+    },
+    {
+      "sequence": 17,
+      "labnote_serial": "labnote0007162",
+      "fingerprint": "1f2d6241973055b6ad74bff3eca0cb9a2801a275368caf888ceedd55d6c04b1d",
+      "fingerprinted_at": "2026-12-15T08:02:26Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:13Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187736"
+    },
+    {
+      "sequence": 18,
+      "labnote_serial": "labnote0007128",
+      "fingerprint": "20697d66c412f70a0c54f30f60b6acc7586e0a31dd538e089815023e4b75a186",
+      "fingerprinted_at": "2026-12-15T08:02:10Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:31Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186966"
+    },
+    {
+      "sequence": 19,
+      "labnote_serial": "labnote0007220",
+      "fingerprint": "2122700d0bc5162ade88374a4eec401220d77b49e931de5ea80f6bc24a990f17",
+      "fingerprinted_at": "2026-12-15T08:02:53Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:37Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189313"
+    },
+    {
+      "sequence": 20,
+      "labnote_serial": "labnote0007139",
+      "fingerprint": "236b56616fdef3480829135c0867f432000a732c250106f1b2b56f368597045c",
+      "fingerprinted_at": "2026-12-15T08:02:15Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:10Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187276"
+    },
+    {
+      "sequence": 21,
+      "labnote_serial": "labnote0007148",
+      "fingerprint": "25d7def64ab26c469c244077c993d8d1a754a9660e2d31df427b302ca092ff9a",
+      "fingerprinted_at": "2026-12-15T08:02:19Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:26Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187394"
+    },
+    {
+      "sequence": 22,
+      "labnote_serial": "labnote0007102",
+      "fingerprint": "2d87ad4ed9f47061d7686d751d008feb5436fbebf7892d336ab1552ee4c70c74",
+      "fingerprinted_at": "2026-12-15T08:01:50Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:23Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186421"
+    },
+    {
+      "sequence": 23,
+      "labnote_serial": "labnote0007230",
+      "fingerprint": "2db451359163532f6a3da991fe81cbdfb21abd807637fa6376012a486c313cae",
+      "fingerprinted_at": "2026-12-15T08:02:59Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:10Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189552"
+    },
+    {
+      "sequence": 24,
+      "labnote_serial": "labnote0007161",
+      "fingerprint": "324948c7ea7a60d05063b8056b39608cd92aa6590bdabd7d06b21377c5736197",
+      "fingerprinted_at": "2026-12-15T08:02:25Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:12Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187729"
+    },
+    {
+      "sequence": 25,
+      "labnote_serial": "labnote0007178",
+      "fingerprint": "36736852ee6fce0fbc13229dfec9688ca5705c9aa70c75a76a68ebe2509cccfc",
+      "fingerprinted_at": "2026-12-15T08:02:33Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:00Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188102"
+    },
+    {
+      "sequence": 26,
+      "labnote_serial": "labnote0007094",
+      "fingerprint": "375d159245e1a8a5cd9b1a24888260cc278745248f3adb8d1d1fd9b9cf61ad07",
+      "fingerprinted_at": "2026-12-15T08:01:46Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:10Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186281"
+    },
+    {
+      "sequence": 27,
+      "labnote_serial": "labnote0007116",
+      "fingerprint": "399a6165ae3784976ce4db8b5d007ff4b0d82844a75b79215819e47008c98880",
+      "fingerprinted_at": "2026-12-15T08:02:02Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:11Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186799"
+    },
+    {
+      "sequence": 28,
+      "labnote_serial": "labnote0007197",
+      "fingerprint": "3a1325589ba1c0665d04c2c59b45c1a8121512874a358866f7a3a49ed5f4ea59",
+      "fingerprinted_at": "2026-12-15T08:02:42Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:42Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188448"
+    },
+    {
+      "sequence": 29,
+      "labnote_serial": "labnote0007182",
+      "fingerprint": "3d12635a215719900ce02e112a86b62fcce3fc6b76080362b4334f5a8aea2535",
+      "fingerprinted_at": "2026-12-15T08:02:35Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:05Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188154"
+    },
+    {
+      "sequence": 30,
+      "labnote_serial": "labnote0007203",
+      "fingerprint": "3d82f383e08b88b9937e0714b9a3c5f77bd2df9dcf90d5341a9775390915f720",
+      "fingerprinted_at": "2026-12-15T08:02:44Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:07:00Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188587"
+    },
+    {
+      "sequence": 31,
+      "labnote_serial": "labnote0007143",
+      "fingerprint": "417430855729109451e72daffe9d843b21edf92cec9cd62590f87bd129c2ffd9",
+      "fingerprinted_at": "2026-12-15T08:02:17Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:17Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187322"
+    },
+    {
+      "sequence": 32,
+      "labnote_serial": "labnote0007097",
+      "fingerprint": "41fa6182f396943205bdd65ef52e4abc9ae41f529742ecbb199f399498076469",
+      "fingerprinted_at": "2026-12-15T08:01:48Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:17Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186365"
+    },
+    {
+      "sequence": 33,
+      "labnote_serial": "labnote0007165",
+      "fingerprint": "428a17b349aa71b36a09d3f180bab3a9ed8ba74b69d70a6891f06d7f02a3a9c3",
+      "fingerprinted_at": "2026-12-15T08:02:27Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187803"
+    },
+    {
+      "sequence": 34,
+      "labnote_serial": "labnote0007215",
+      "fingerprint": "4b1ec41a72178b01943ea153be2e0459db48bdea55efee3728adce3d4349904a",
+      "fingerprinted_at": "2026-12-15T08:02:49Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:31Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189266"
+    },
+    {
+      "sequence": 35,
+      "labnote_serial": "labnote0007133",
+      "fingerprint": "4c334b7056b30c92aa4409ab053f66a3064f163788a248c331c43bdc1c03cc90",
+      "fingerprinted_at": "2026-12-15T08:02:12Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:00Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187180"
+    },
+    {
+      "sequence": 36,
+      "labnote_serial": "labnote0007117",
+      "fingerprint": "4f436540126053fcf0d21844b9f503031116ee1ce0cf933a009a051af73011fd",
+      "fingerprinted_at": "2026-12-15T08:02:02Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:12Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186805"
+    },
+    {
+      "sequence": 37,
+      "labnote_serial": "labnote0007205",
+      "fingerprint": "4fd13ecc159b21610cb310ca652be5024c7d4423f9867894bfc214edf9c24980",
+      "fingerprinted_at": "2026-12-15T08:02:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:07:10Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188676"
+    },
+    {
+      "sequence": 38,
+      "labnote_serial": "labnote0007176",
+      "fingerprint": "526d560ffc0ed293785f333d1148f09658d8465f2aa7ec0ba68a5eb28be72c7b",
+      "fingerprinted_at": "2026-12-15T08:02:32Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:57Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188070"
+    },
+    {
+      "sequence": 39,
+      "labnote_serial": "labnote0007180",
+      "fingerprint": "5333e489d1e01fbfe8b317f79cd5258738a53c7c42aeac88f93ba4a5118e2993",
+      "fingerprinted_at": "2026-12-15T08:02:34Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:03Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188134"
+    },
+    {
+      "sequence": 40,
+      "labnote_serial": "labnote0007241",
+      "fingerprint": "53d1742e9c94962b1d27546f453949e907a6deb175b0b960ed411a853ecb7c94",
+      "fingerprinted_at": "2026-12-15T08:03:06Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:34Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189733"
+    },
+    {
+      "sequence": 41,
+      "labnote_serial": "labnote0007177",
+      "fingerprint": "56284e25a6790b0ac0e36ace2b6c2ac1c94f03f86a17fefc3dce0c3b3da60ab3",
+      "fingerprinted_at": "2026-12-15T08:02:33Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:59Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188078"
+    },
+    {
+      "sequence": 42,
+      "labnote_serial": "labnote0007107",
+      "fingerprint": "5a478e3207b1419531e65371398fa7076a5ecca9a6bb5cbf8e7283461d4d1401",
+      "fingerprinted_at": "2026-12-15T08:01:54Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:31Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186498"
+    },
+    {
+      "sequence": 43,
+      "labnote_serial": "labnote0007144",
+      "fingerprint": "5b12095fa790d32b1a079207385313abdfd7150c76cdb7e512331493b9b85b92",
+      "fingerprinted_at": "2026-12-15T08:02:17Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:18Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187330"
+    },
+    {
+      "sequence": 44,
+      "labnote_serial": "labnote0007232",
+      "fingerprint": "5b16aba0fedb68dfcdb339fedba8f7eec924610d8c97831cd7445a8946035700",
+      "fingerprinted_at": "2026-12-15T08:03:00Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:13Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189577"
+    },
+    {
+      "sequence": 45,
+      "labnote_serial": "labnote0007239",
+      "fingerprint": "5d2a0f86b8261cd1e79d54e6587949c51052997b3070ebe9ed6558b69c860674",
+      "fingerprinted_at": "2026-12-15T08:03:04Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:30Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189705"
+    },
+    {
+      "sequence": 46,
+      "labnote_serial": "labnote0007199",
+      "fingerprint": "5e247a3170d96014b26837be63472a8c4d1774a123e0aa1cea39693a5cc6bce1",
+      "fingerprinted_at": "2026-12-15T08:02:42Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:45Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188479"
+    },
+    {
+      "sequence": 47,
+      "labnote_serial": "labnote0007222",
+      "fingerprint": "5ea3aa017d1a1eee8cd4637bc2593a62194638f60df501dd61fb02e15c1339a0",
+      "fingerprinted_at": "2026-12-15T08:02:54Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:39Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189323"
+    },
+    {
+      "sequence": 48,
+      "labnote_serial": "labnote0007118",
+      "fingerprint": "5f6421f38a3da2862d97c020225ad6c1b6da4d9fa49f46ed29e385d7c953da2c",
+      "fingerprinted_at": "2026-12-15T08:02:03Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:13Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186813"
+    },
+    {
+      "sequence": 49,
+      "labnote_serial": "labnote0007195",
+      "fingerprint": "5f94119abc7c4fc01ce14c98ea423fa0db73a5a02cb478d3c0d82272908817ce",
+      "fingerprinted_at": "2026-12-15T08:02:41Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:40Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188431"
+    },
+    {
+      "sequence": 50,
+      "labnote_serial": "labnote0007226",
+      "fingerprint": "613fb2c41c23a3218347b357d544396e4bd753b92f3c33c3bd43da4b7fee117e",
+      "fingerprinted_at": "2026-12-15T08:02:57Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:43Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189353"
+    },
+    {
+      "sequence": 51,
+      "labnote_serial": "labnote0007089",
+      "fingerprint": "61c7971f59bf8481e94597ed5582fa39366d55ba490f099d8b0b0eaf2dd19ee6",
+      "fingerprinted_at": "2026-12-14T17:11:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T00:33:53Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "180994027"
+    },
+    {
+      "sequence": 52,
+      "labnote_serial": "labnote0007101",
+      "fingerprint": "622ce573d711059aad5ed6ddcf7f6ec5ed043529e8a1d5cd9a39d26db707105c",
+      "fingerprinted_at": "2026-12-15T08:01:50Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186412"
+    },
+    {
+      "sequence": 53,
+      "labnote_serial": "labnote0007191",
+      "fingerprint": "628331593d020d67de7aff37eafac45234e168ad59e92d3baef2ad8fba3a218b",
+      "fingerprinted_at": "2026-12-15T08:02:39Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:35Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188401"
+    },
+    {
+      "sequence": 54,
+      "labnote_serial": "labnote0007163",
+      "fingerprint": "640a208ff4a4ad0f8821a1c82f673e73f9aff19666e4b43b7d2ebef4b6418df5",
+      "fingerprinted_at": "2026-12-15T08:02:26Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:17Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187753"
+    },
+    {
+      "sequence": 55,
+      "labnote_serial": "labnote0007170",
+      "fingerprint": "6459c4124c657663ba5bdc97d5fc187150f85d8538eeb0a25908db7f6311fad6",
+      "fingerprinted_at": "2026-12-15T08:02:29Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:49Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188011"
+    },
+    {
+      "sequence": 56,
+      "labnote_serial": "labnote0007100",
+      "fingerprint": "65c4dd5e22b3bb3beb71027cb4883b5c91369af5b3dcbc99a1b24947c2dbc72a",
+      "fingerprinted_at": "2026-12-15T08:01:49Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186406"
+    },
+    {
+      "sequence": 57,
+      "labnote_serial": "labnote0007120",
+      "fingerprint": "65fd32f173f20040b1353920cb95162b91f2ba5bda183405af0785846422663c",
+      "fingerprinted_at": "2026-12-15T08:02:04Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:15Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186826"
+    },
+    {
+      "sequence": 58,
+      "labnote_serial": "labnote0007140",
+      "fingerprint": "6668fa2d1a75c086e4a3875d2259808fd27a8317ec1f12d3dff7952b82145159",
+      "fingerprinted_at": "2026-12-15T08:02:15Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:12Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187284"
+    },
+    {
+      "sequence": 59,
+      "labnote_serial": "labnote0007088",
+      "fingerprint": "677d92b276835b084087421f2328a2b64a2f772d76b005026e8e6fb54a85b822",
+      "fingerprinted_at": "2026-12-14T17:11:29Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T00:33:32Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "180993931"
+    },
+    {
+      "sequence": 60,
+      "labnote_serial": "labnote0007112",
+      "fingerprint": "69e4c86cd4a3385bf9bf8b6cbea2dabf076b372f82d55dd9317d4e9515a2183f",
+      "fingerprinted_at": "2026-12-15T08:01:58Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:05Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186754"
+    },
+    {
+      "sequence": 61,
+      "labnote_serial": "labnote0007150",
+      "fingerprint": "6a1ed74f4d60726d707562655132f833de34d3b18ee993048eabcb66dd353ba5",
+      "fingerprinted_at": "2026-12-15T08:02:20Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:51Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187551"
+    },
+    {
+      "sequence": 62,
+      "labnote_serial": "labnote0007210",
+      "fingerprint": "6c2958146f8a36dba2ecae37dd8d4f1991e8e5543ed5bc10f7393bfab1b4598d",
+      "fingerprinted_at": "2026-12-15T08:02:47Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189200"
+    },
+    {
+      "sequence": 63,
+      "labnote_serial": "labnote0007242",
+      "fingerprint": "6d99796ed8463d8a86878b7a48006186aa1591726d6414276142f5fa5650a0a9",
+      "fingerprinted_at": "2026-12-15T08:03:06Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:38Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189751"
+    },
+    {
+      "sequence": 64,
+      "labnote_serial": "labnote0007154",
+      "fingerprint": "6ffe52676cc284240d6e7715b3575e6608ee44215dc57833851b10199883c4bf",
+      "fingerprinted_at": "2026-12-15T08:02:22Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:58Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187594"
+    },
+    {
+      "sequence": 65,
+      "labnote_serial": "labnote0007218",
+      "fingerprint": "73b9b4b65bcdcf97ccbe48363ca6e43ec158ecb871db7cc110dd64c2fcc66846",
+      "fingerprinted_at": "2026-12-15T08:02:51Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:35Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189288"
+    },
+    {
+      "sequence": 66,
+      "labnote_serial": "labnote0007153",
+      "fingerprint": "74dd3bd7bc12f26590dd63225aa660112db1a7337a14d9c64e223cf6cfaef2a2",
+      "fingerprinted_at": "2026-12-15T08:02:22Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:55Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187581"
+    },
+    {
+      "sequence": 67,
+      "labnote_serial": "labnote0007141",
+      "fingerprint": "74e628ae865e5ad1706f52d78645643fc914d8e1fdaf04bd830b9eb4b1c0828f",
+      "fingerprinted_at": "2026-12-15T08:02:16Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:13Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187296"
+    },
+    {
+      "sequence": 68,
+      "labnote_serial": "labnote0007237",
+      "fingerprint": "753a16341dc7246161595627448c1ff6ce1ed45ec027a70ec7c262a2687f6562",
+      "fingerprinted_at": "2026-12-15T08:03:03Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:27Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189679"
+    },
+    {
+      "sequence": 69,
+      "labnote_serial": "labnote0007207",
+      "fingerprint": "770eea51adafcb896b9d2804407106b7e7c6bd962c184a6678315a68ceb12f97",
+      "fingerprinted_at": "2026-12-15T08:02:46Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:41Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189777"
+    },
+    {
+      "sequence": 70,
+      "labnote_serial": "labnote0007096",
+      "fingerprint": "7826cbc0c5490a23bc3e1bd6aee62767b5f69f2774a1ce1465cf563fd3d82977",
+      "fingerprinted_at": "2026-12-15T08:01:47Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:15Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186348"
+    },
+    {
+      "sequence": 71,
+      "labnote_serial": "labnote0007126",
+      "fingerprint": "7b21e69edf68525600b7527c97844df497f2b28cc6bb0f252885f52bb34bd9f9",
+      "fingerprinted_at": "2026-12-15T08:02:08Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:28Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186937"
+    },
+    {
+      "sequence": 72,
+      "labnote_serial": "labnote0007214",
+      "fingerprint": "7b607866774cd150ccd0fced9803e57da2514a8c4179770ac43ca2870b70eb3f",
+      "fingerprinted_at": "2026-12-15T08:02:49Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:30Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189261"
+    },
+    {
+      "sequence": 73,
+      "labnote_serial": "labnote0007201",
+      "fingerprint": "7cae30fa12756d5d942286d72b6eafcd97b4a4603a65a9e300e94c52bf08d855",
+      "fingerprinted_at": "2026-12-15T08:02:43Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:50Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188520"
+    },
+    {
+      "sequence": 74,
+      "labnote_serial": "labnote0007092",
+      "fingerprint": "7cc4de6e48e549c46cd2a24bf11d83f9d7e777a5e7bd4ae903675eff20f4ce4e",
+      "fingerprinted_at": "2026-12-15T08:01:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:06Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186239"
+    },
+    {
+      "sequence": 75,
+      "labnote_serial": "labnote0007183",
+      "fingerprint": "8049dc86751263d0a18f85a130b18b181024901e2104c41d2a55679656927b38",
+      "fingerprinted_at": "2026-12-15T08:02:36Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:06Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188162"
+    },
+    {
+      "sequence": 76,
+      "labnote_serial": "labnote0007166",
+      "fingerprint": "80609401769bc663cd6e8ff24c633d67b2cfc094dce6cbd53ac6e8c92411408c",
+      "fingerprinted_at": "2026-12-15T08:02:28Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:24Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187817"
+    },
+    {
+      "sequence": 77,
+      "labnote_serial": "labnote0007091",
+      "fingerprint": "8064196f256cda22d6842a5e29c2db326ee1f65b78d7eaf2c04908e2c0b44654",
+      "fingerprinted_at": "2026-12-15T08:01:44Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:02Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186206"
+    },
+    {
+      "sequence": 78,
+      "labnote_serial": "labnote0007104",
+      "fingerprint": "81c2881473da37fc4ea18c20eb3ca433a054af27dada1a8967362b4fee2ddbee",
+      "fingerprinted_at": "2026-12-15T08:01:51Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:25Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186445"
+    },
+    {
+      "sequence": 79,
+      "labnote_serial": "labnote0007192",
+      "fingerprint": "82397ab4b3beab4b97838b8e4f017472194278a43096f347bbd692e071879674",
+      "fingerprinted_at": "2026-12-15T08:02:39Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:36Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188408"
+    },
+    {
+      "sequence": 80,
+      "labnote_serial": "labnote0007113",
+      "fingerprint": "83a8fe32c75fe91030742ee18b0024c3f4e4f155b8655c8a90bbd075b6b12075",
+      "fingerprinted_at": "2026-12-15T08:01:59Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:07Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186774"
+    },
+    {
+      "sequence": 81,
+      "labnote_serial": "labnote0007134",
+      "fingerprint": "84217d4b266d5741cbdd80b11f03a2868ba5cdd5bbe7fb00eb7fd0ca3bce840c",
+      "fingerprinted_at": "2026-12-15T08:02:13Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:01Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187187"
+    },
+    {
+      "sequence": 82,
+      "labnote_serial": "labnote0007111",
+      "fingerprint": "8951fe3ee163ecc1c670333bc17da86b56dd2ddea88bb749992e19aaea28aec3",
+      "fingerprinted_at": "2026-12-15T08:01:57Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:03Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186738"
+    },
+    {
+      "sequence": 83,
+      "labnote_serial": "labnote0007115",
+      "fingerprint": "8a0e6370888f7dee92fab1f473a62db31c608845021d693863b6fc9b5c077dca",
+      "fingerprinted_at": "2026-12-15T08:02:01Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:09Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186792"
+    },
+    {
+      "sequence": 84,
+      "labnote_serial": "labnote0007145",
+      "fingerprint": "8a2874a8930319e4c6b653b1403d152a06e3e469212badf63d04cd9409fff593",
+      "fingerprinted_at": "2026-12-15T08:02:18Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:20Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187343"
+    },
+    {
+      "sequence": 85,
+      "labnote_serial": "labnote0007142",
+      "fingerprint": "8b870c6d4eff72b49104c38cd121d43df8d738d62786a62489388b02b187a339",
+      "fingerprinted_at": "2026-12-15T08:02:16Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:15Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187313"
+    },
+    {
+      "sequence": 86,
+      "labnote_serial": "labnote0007151",
+      "fingerprint": "8c9dde56a5fdac56e3178cc4997d3d48dbde4ab386bac109d501e8a87b23f39b",
+      "fingerprinted_at": "2026-12-15T08:02:21Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:53Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187566"
+    },
+    {
+      "sequence": 87,
+      "labnote_serial": "labnote0007114",
+      "fingerprint": "8fe18fd0bbe840c6582062ba593938677c5e43d27099f6d9fdf72420796e562b",
+      "fingerprinted_at": "2026-12-15T08:02:00Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:23Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189205"
+    },
+    {
+      "sequence": 88,
+      "labnote_serial": "labnote0007190",
+      "fingerprint": "924f553cb7dc0a5e8aabf7d6145d893355ff3fc057a5e261941904c280d71608",
+      "fingerprinted_at": "2026-12-15T08:02:39Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:34Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188396"
+    },
+    {
+      "sequence": 89,
+      "labnote_serial": "labnote0007155",
+      "fingerprint": "937a152ce5d010923f9ef275962e73d4c483eba44545c878302c0a70557272af",
+      "fingerprinted_at": "2026-12-15T08:02:23Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:00Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187607"
+    },
+    {
+      "sequence": 90,
+      "labnote_serial": "labnote0007093",
+      "fingerprint": "93c1ea85e9fecc9572b4ac97aaf23b1232dd6ee0877be47ee95ed31956029825",
+      "fingerprinted_at": "2026-12-15T08:01:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:09Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186269"
+    },
+    {
+      "sequence": 91,
+      "labnote_serial": "labnote0007219",
+      "fingerprint": "93c70768811f6349b9ec294633342ab40e03be95f61fddf469fbdf7fd09972cc",
+      "fingerprinted_at": "2026-12-15T08:02:52Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:36Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189298"
+    },
+    {
+      "sequence": 92,
+      "labnote_serial": "labnote0007206",
+      "fingerprint": "942e2c6d9d6056df513cfef8b5cd852059d9b8c0eaaaed52f58f141ad092ed38",
+      "fingerprinted_at": "2026-12-15T08:02:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:07:39Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188907"
+    },
+    {
+      "sequence": 93,
+      "labnote_serial": "labnote0007138",
+      "fingerprint": "954a97cb78d9789655aefda3c9e7aa284f1b5e6257c450c3c024517a1c3d89c9",
+      "fingerprinted_at": "2026-12-15T08:02:14Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:08Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187257"
+    },
+    {
+      "sequence": 94,
+      "labnote_serial": "labnote0007147",
+      "fingerprint": "95dd9a01e1422dfe0d034652e0677d5043d3b1fcfe256d3e84b247971599e546",
+      "fingerprinted_at": "2026-12-15T08:02:19Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:25Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187384"
+    },
+    {
+      "sequence": 95,
+      "labnote_serial": "labnote0007158",
+      "fingerprint": "9606d2e5a5a90cf2d743c9d417d18af0fd7336dfadba01e3a51e41c35caed9ff",
+      "fingerprinted_at": "2026-12-15T08:02:24Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:05Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187667"
+    },
+    {
+      "sequence": 96,
+      "labnote_serial": "labnote0007187",
+      "fingerprint": "9610f2debb370fdab3de03ebc2c83ded7cbdc367b3f224689bd6c63e2950b2d8",
+      "fingerprinted_at": "2026-12-15T08:02:37Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:11Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188210"
+    },
+    {
+      "sequence": 97,
+      "labnote_serial": "labnote0007146",
+      "fingerprint": "9633567ff04f780e26d123259890c9fe058991a388d19eea9ce33dc19154758f",
+      "fingerprinted_at": "2026-12-15T08:02:18Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187358"
+    },
+    {
+      "sequence": 98,
+      "labnote_serial": "labnote0007188",
+      "fingerprint": "96cde5debf8e46563edd0491e76a167ec338619df97e69788d951c5ff0484624",
+      "fingerprinted_at": "2026-12-15T08:02:38Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:12Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188222"
+    },
+    {
+      "sequence": 99,
+      "labnote_serial": "labnote0007198",
+      "fingerprint": "97e1eec31f7b6a4b49a6c0da6a89d4b537c67709f70ff1a0a1b15bfabef9e1c8",
+      "fingerprinted_at": "2026-12-15T08:02:42Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:43Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188455"
+    },
+    {
+      "sequence": 100,
+      "labnote_serial": "labnote0007233",
+      "fingerprint": "9ed9bf02e19685834b7b63d1505def865d6a62b91fd9c5942be6ab74df74089a",
+      "fingerprinted_at": "2026-12-15T08:03:01Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:17Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189595"
+    },
+    {
+      "sequence": 101,
+      "labnote_serial": "labnote0007172",
+      "fingerprint": "9ff093dd5fe9a077a34c4b10e42d62da46a85878a7d442d8c27050e2f3c948ab",
+      "fingerprinted_at": "2026-12-15T08:02:30Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:52Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188032"
+    },
+    {
+      "sequence": 102,
+      "labnote_serial": "labnote0007229",
+      "fingerprint": "a04daad85405e9554a1a0f8bf78f9d9f52e8489d28d46328cae525df3dc7b989",
+      "fingerprinted_at": "2026-12-15T08:02:59Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:08Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189530"
+    },
+    {
+      "sequence": 103,
+      "labnote_serial": "labnote0007194",
+      "fingerprint": "a0933f8fd5871ce153d1915e0000ad913e6453097c03c3f446e9996d6b6c75a4",
+      "fingerprinted_at": "2026-12-15T08:02:40Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:39Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188426"
+    },
+    {
+      "sequence": 104,
+      "labnote_serial": "labnote0007103",
+      "fingerprint": "a39daa569aabd3b141883d9a1aea36e4ec306254fed00c32761def7db5865d5f",
+      "fingerprinted_at": "2026-12-15T08:01:51Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:24Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186427"
+    },
+    {
+      "sequence": 105,
+      "labnote_serial": "labnote0007132",
+      "fingerprint": "a414295aeb3a851dee0537cc608af61789dbb17098a1ce2cf9cab68384acd26c",
+      "fingerprinted_at": "2026-12-15T08:02:12Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:59Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187171"
+    },
+    {
+      "sequence": 106,
+      "labnote_serial": "labnote0007193",
+      "fingerprint": "a46437f9146fc984f837a6ac7c48cbbb29079a3a9700ced4f78afad6f25d05ee",
+      "fingerprinted_at": "2026-12-15T08:02:40Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:38Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188417"
+    },
+    {
+      "sequence": 107,
+      "labnote_serial": "labnote0007179",
+      "fingerprint": "a5fc07d27874540edbf44bcdc841bae1d8056cd7959a82b7a56f8bc1d41f67a2",
+      "fingerprinted_at": "2026-12-15T08:02:34Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:01Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188113"
+    },
+    {
+      "sequence": 108,
+      "labnote_serial": "labnote0007189",
+      "fingerprint": "a664b546661c959398117d8cacc38882f189d9c4262eec1d429f09ee21f09939",
+      "fingerprinted_at": "2026-12-15T08:02:38Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:14Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188244"
+    },
+    {
+      "sequence": 109,
+      "labnote_serial": "labnote0007234",
+      "fingerprint": "a901ebadd6f1daed8672d2e743c8a601cc9cff2a07a7db07f2e0e8fe398da2bc",
+      "fingerprinted_at": "2026-12-15T08:03:01Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189644"
+    },
+    {
+      "sequence": 110,
+      "labnote_serial": "labnote0007200",
+      "fingerprint": "a96b61491319b5799e8318cbcf67430474b183dea54c7709fb10944f76b69f16",
+      "fingerprinted_at": "2026-12-15T08:02:43Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:48Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188510"
+    },
+    {
+      "sequence": 111,
+      "labnote_serial": "labnote0007125",
+      "fingerprint": "ae7ac766077d4f7e75d415e9838d6ec14883ef2de416d171fa3e5a7e0de6abb2",
+      "fingerprinted_at": "2026-12-15T08:02:08Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:27Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186927"
+    },
+    {
+      "sequence": 112,
+      "labnote_serial": "labnote0007184",
+      "fingerprint": "b1766c3dfd916e2a6717fbc54718b9558274ac14159d0484a9087888bcc59fe0",
+      "fingerprinted_at": "2026-12-15T08:02:36Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:08Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188176"
+    },
+    {
+      "sequence": 113,
+      "labnote_serial": "labnote0007129",
+      "fingerprint": "b1fe7fdfa86e8bb267db6788e25ce6b9c8bd1125a8e67fb71242e53690b60d66",
+      "fingerprinted_at": "2026-12-15T08:02:10Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:32Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186979"
+    },
+    {
+      "sequence": 114,
+      "labnote_serial": "labnote0007105",
+      "fingerprint": "b429e59ab3f0d1e0edf26aeefff2775fa4e0787e0094579339eb37ea6ee93d0a",
+      "fingerprinted_at": "2026-12-15T08:01:52Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:26Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186458"
+    },
+    {
+      "sequence": 115,
+      "labnote_serial": "labnote0007224",
+      "fingerprint": "b49483204940cf184497198524ef8961eb153223b9da1449fec635544ec495a6",
+      "fingerprinted_at": "2026-12-15T08:02:56Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:41Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189337"
+    },
+    {
+      "sequence": 116,
+      "labnote_serial": "labnote0007152",
+      "fingerprint": "b5c1b393db81236b1766d3c15e0142c2c40241b1c797dbef88e81fbcdb6a8997",
+      "fingerprinted_at": "2026-12-15T08:02:21Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:54Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187577"
+    },
+    {
+      "sequence": 117,
+      "labnote_serial": "labnote0007168",
+      "fingerprint": "b84dd17146a1c6105b71e8242f4104fddc327284c28f0c31c60f25a9dd34a9bc",
+      "fingerprinted_at": "2026-12-15T08:02:29Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:27Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187840"
+    },
+    {
+      "sequence": 118,
+      "labnote_serial": "labnote0007216",
+      "fingerprint": "bdb2cffe191898cfa6e5c4c0b89e82d81b33c717efaa608d36b7a548b51b97a3",
+      "fingerprinted_at": "2026-12-15T08:02:50Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:32Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189277"
+    },
+    {
+      "sequence": 119,
+      "labnote_serial": "labnote0007231",
+      "fingerprint": "be7b937a352d124e5f4173c1909f5615d87cee299201ff527fcbd8ec714570ab",
+      "fingerprinted_at": "2026-12-15T08:03:00Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:12Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189569"
+    },
+    {
+      "sequence": 120,
+      "labnote_serial": "labnote0007090",
+      "fingerprint": "c02b6a5bba2a6de47957d999b2733b6dced084575117e3ce548ba626844424d7",
+      "fingerprinted_at": "2026-12-15T08:01:43Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:01Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186183"
+    },
+    {
+      "sequence": 121,
+      "labnote_serial": "labnote0007223",
+      "fingerprint": "c0bca548e8d608209057455309d783d807691fd516b79c5a911f5cfb23912027",
+      "fingerprinted_at": "2026-12-15T08:02:55Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:40Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189329"
+    },
+    {
+      "sequence": 122,
+      "labnote_serial": "labnote0007149",
+      "fingerprint": "c1aac137e9786673f82ddc4f564a891f0c28f12eed65c7507dc9594e221585d2",
+      "fingerprinted_at": "2026-12-15T08:02:20Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:27Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187400"
+    },
+    {
+      "sequence": 123,
+      "labnote_serial": "labnote0007130",
+      "fingerprint": "c1e6780a78f6b3b6396f18e3bc603d501e337182af486c6df2d5d612b9794069",
+      "fingerprinted_at": "2026-12-15T08:02:11Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:57Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187155"
+    },
+    {
+      "sequence": 124,
+      "labnote_serial": "labnote0007185",
+      "fingerprint": "c2a88d083d5325469b56555b3dad3fbac02a6da41a113173696829b7fbf7994e",
+      "fingerprinted_at": "2026-12-15T08:02:36Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:09Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188191"
+    },
+    {
+      "sequence": 125,
+      "labnote_serial": "labnote0007212",
+      "fingerprint": "c4bec7a7cd9ad8a6393a8f8d21add5ddd34976b417c39410debcd724909b76ab",
+      "fingerprinted_at": "2026-12-15T08:02:48Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:25Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189219"
+    },
+    {
+      "sequence": 126,
+      "labnote_serial": "labnote0007123",
+      "fingerprint": "c5280bc364aceebaa4f4dbaa6f6ed60d6d2bcd18f313f6edac1a52097946c611",
+      "fingerprinted_at": "2026-12-15T08:02:06Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:24Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186905"
+    },
+    {
+      "sequence": 127,
+      "labnote_serial": "labnote0007098",
+      "fingerprint": "c685174cf8f21f314d2a29d33c63ab6f4e43dba035b1e6bcb804d42ec04e9677",
+      "fingerprinted_at": "2026-12-15T08:01:48Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:18Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186374"
+    },
+    {
+      "sequence": 128,
+      "labnote_serial": "labnote0007157",
+      "fingerprint": "cb3d80309eb9e6c2aaf55cfbb77b9e0e55cf6be324acb3978cef95af10c7ada8",
+      "fingerprinted_at": "2026-12-15T08:02:23Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:04Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187652"
+    },
+    {
+      "sequence": 129,
+      "labnote_serial": "labnote0007110",
+      "fingerprint": "cbb959ac1da5f98d3937ee40a9084f677193d3b0c5203a4e8cbd0d2b2f76ad05",
+      "fingerprinted_at": "2026-12-15T08:01:57Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:00Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186705"
+    },
+    {
+      "sequence": 130,
+      "labnote_serial": "labnote0007221",
+      "fingerprint": "cd11ad50d70d4ef66d8296ca6ae2202a3822f6bd3435156e49ae9f9f781e5647",
+      "fingerprinted_at": "2026-12-15T08:02:54Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:38Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189319"
+    },
+    {
+      "sequence": 131,
+      "labnote_serial": "labnote0007135",
+      "fingerprint": "cf1f4a5f470ff961fece058e04a1237b69e790c435b547ee90ae1ee05896c87e",
+      "fingerprinted_at": "2026-12-15T08:02:13Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:04:02Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187208"
+    },
+    {
+      "sequence": 132,
+      "labnote_serial": "labnote0007181",
+      "fingerprint": "cf94c7ad7b1c8d54a9482aec960c59a540a9875a3afa150b2b767a4d12f9aa4e",
+      "fingerprinted_at": "2026-12-15T08:02:35Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:04Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188143"
+    },
+    {
+      "sequence": 133,
+      "labnote_serial": "labnote0007228",
+      "fingerprint": "d02b3942157f0d9ede1f7abd73684d6d0a3464e796687b8bc67eac1cdd84a99c",
+      "fingerprinted_at": "2026-12-15T08:02:58Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:47Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189386"
+    },
+    {
+      "sequence": 134,
+      "labnote_serial": "labnote0007202",
+      "fingerprint": "d2d20a9fc81a600633a676824c9f05133d1181a8f47630095eeaba8f7c4581de",
+      "fingerprinted_at": "2026-12-15T08:02:44Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:54Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188556"
+    },
+    {
+      "sequence": 135,
+      "labnote_serial": "labnote0007169",
+      "fingerprint": "d2fd9d8f978e39eaf8fc4dfcf14aedc758f046b6ec175ee2c8850c2f57d1242f",
+      "fingerprinted_at": "2026-12-15T08:02:29Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:28Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187848"
+    },
+    {
+      "sequence": 136,
+      "labnote_serial": "labnote0007167",
+      "fingerprint": "d3ea13e925dca79d3c7619f5bf8d2085ff608eb6a5183a2a88744fba3606c9e3",
+      "fingerprinted_at": "2026-12-15T08:02:28Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:26Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187834"
+    },
+    {
+      "sequence": 137,
+      "labnote_serial": "labnote0007208",
+      "fingerprint": "d4e25f5782315fbe9a6579ae858110fb92280da82f96d7f9fe20a476881a065d",
+      "fingerprinted_at": "2026-12-15T08:02:46Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:07:57Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189014"
+    },
+    {
+      "sequence": 138,
+      "labnote_serial": "labnote0007173",
+      "fingerprint": "d6e0360bc93c1e38b1c3d689b832f84cd6da0d358a9fb26a4555c0fe8e2259df",
+      "fingerprinted_at": "2026-12-15T08:02:31Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:53Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188038"
+    },
+    {
+      "sequence": 139,
+      "labnote_serial": "labnote0007160",
+      "fingerprint": "d842be046ea8bde86b3798dd297533e952118d018b7e4e49ea255185d68b6045",
+      "fingerprinted_at": "2026-12-15T08:02:25Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:11Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181187726"
+    },
+    {
+      "sequence": 140,
+      "labnote_serial": "labnote0007109",
+      "fingerprint": "dad8d04d5c62ac5792e17ec620232886f1798fa2d7f1220eb40fc729cfe5ed83",
+      "fingerprinted_at": "2026-12-15T08:01:56Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:33Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186531"
+    },
+    {
+      "sequence": 141,
+      "labnote_serial": "labnote0007209",
+      "fingerprint": "dae40225c42a0ec12f5506c7d0799bfcdb611afa4387063ae0380f4a5130b78f",
+      "fingerprinted_at": "2026-12-15T08:02:47Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:01Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189051"
+    },
+    {
+      "sequence": 142,
+      "labnote_serial": "labnote0007186",
+      "fingerprint": "e1c78594b4f872cf6cc4b8ac65768ad628718acb66372c92c0dd754564254581",
+      "fingerprinted_at": "2026-12-15T08:02:37Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:10Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188203"
+    },
+    {
+      "sequence": 143,
+      "labnote_serial": "labnote0007235",
+      "fingerprint": "e42fd1d2183fc44d9268f8dbce5c935feb2d7a6be3006ce7d68c9367aec4bb9c",
+      "fingerprinted_at": "2026-12-15T08:03:02Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:25Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189663"
+    },
+    {
+      "sequence": 144,
+      "labnote_serial": "labnote0007213",
+      "fingerprint": "e72862df8a78ffc5469a60011c8926499e1124d3dbc13e5a746468e05c5937d7",
+      "fingerprinted_at": "2026-12-15T08:02:48Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:26Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189233"
+    },
+    {
+      "sequence": 145,
+      "labnote_serial": "labnote0007227",
+      "fingerprint": "ee576edd4d2aba9c84a609463f94e9ee3d10c9f11cf01c090bb5e260b208b7ec",
+      "fingerprinted_at": "2026-12-15T08:02:58Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:45Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189369"
+    },
+    {
+      "sequence": 146,
+      "labnote_serial": "labnote0007236",
+      "fingerprint": "efdd5008871772297ec40b2fd6a235e6f10de00cd4013a21082842e63a4af929",
+      "fingerprinted_at": "2026-12-15T08:03:02Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:26Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189669"
+    },
+    {
+      "sequence": 147,
+      "labnote_serial": "labnote0007225",
+      "fingerprint": "f0850987331590b7c97867349d69224f452fdf48ff308b52d1edc343cc9b7c86",
+      "fingerprinted_at": "2026-12-15T08:02:56Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:08:42Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189347"
+    },
+    {
+      "sequence": 148,
+      "labnote_serial": "labnote0007238",
+      "fingerprint": "f17b4ffc1cce1f2c791c0df82692ebe321700eef8aa6af39be5d1e14a9d443e1",
+      "fingerprinted_at": "2026-12-15T08:03:03Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:09:29Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181189693"
+    },
+    {
+      "sequence": 149,
+      "labnote_serial": "labnote0007171",
+      "fingerprint": "f4e82c773113b66eacbf36bcde7d4bbb5a4aaf3ebb607feb16fd03812122ab93",
+      "fingerprinted_at": "2026-12-15T08:02:30Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:05:51Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188026"
+    },
+    {
+      "sequence": 150,
+      "labnote_serial": "labnote0007204",
+      "fingerprint": "f73dbc381ef3215be957146a04db62dca72f662bb9c8efa3899a9881881cdc45",
+      "fingerprinted_at": "2026-12-15T08:02:45Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:07:06Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188632"
+    },
+    {
+      "sequence": 151,
+      "labnote_serial": "labnote0007095",
+      "fingerprint": "fa0120a7e8b85c51e89afccaf16601327b666c42e8f6826db5c695305c9f8065",
+      "fingerprinted_at": "2026-12-15T08:01:47Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:11Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186294"
+    },
+    {
+      "sequence": 152,
+      "labnote_serial": "labnote0007108",
+      "fingerprint": "fb1b4005f16a669692e5cf244aa1582dcbd25d3b58f7be0f2c187ed5d4ddf0e2",
+      "fingerprinted_at": "2026-12-15T08:01:55Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:02:32Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186509"
+    },
+    {
+      "sequence": 153,
+      "labnote_serial": "labnote0007119",
+      "fingerprint": "fb6dd1042bb1d416526e6c82e37840a54781db51dfb44cefbbd7320898757264",
+      "fingerprinted_at": "2026-12-15T08:02:03Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:14Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186816"
+    },
+    {
+      "sequence": 154,
+      "labnote_serial": "labnote0007196",
+      "fingerprint": "fea59957fd95ac2ef688e9355326f7439c5d1f9223537be00f61de4e9d11a586",
+      "fingerprinted_at": "2026-12-15T08:02:41Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:06:41Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181188439"
+    },
+    {
+      "sequence": 155,
+      "labnote_serial": "labnote0007122",
+      "fingerprint": "ffcf2e611cac3ccc1f15020ed36569624edb54e4b3664ec0c3b547af4e6be225",
+      "fingerprinted_at": "2026-12-15T08:02:06Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-15T08:03:22Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "181186886"
+    }
+  ]
+}
