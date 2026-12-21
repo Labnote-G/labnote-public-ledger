@@ -1,0 +1,26 @@
+{
+  "schema_version": 3,
+  "fingerprints_format": "labnote-fingerprint-timestamp-v4",
+  "product": "Labnote",
+  "ledger_date": "2026-12-21",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-21T16:00:00Z",
+  "publication_scope": "research_log_latest_fingerprints",
+  "privacy_note": "No log titles, bodies, authors, project names, or attachment names are published.",
+  "record_count": 1,
+  "fingerprints_file": "fingerprints.txt",
+  "fingerprints_sha256": "f05cac9cddb9d30e9407d38e435780bdfea1f77daf847321d9e8597bd894ad78",
+  "previous_manifest_sha256": "bf69d269814bb07bcfcd77957641c893e348f76525208ed4656ba6859d892800",
+  "records": [
+    {
+      "sequence": 1,
+      "labnote_serial": "labnote0007847",
+      "fingerprint": "9279dcab844538d0afc91676af019815c8b3688d99fa491ed5389040ee1bcbf1",
+      "fingerprinted_at": "2026-12-20T17:51:09Z",
+      "timestamp_status": "VERIFIED",
+      "timestamp_time": "2026-12-20T17:51:29Z",
+      "tsa_provider": "https://freetsa.org/tsr",
+      "timestamp_serial": "184499693"
+    }
+  ]
+}
